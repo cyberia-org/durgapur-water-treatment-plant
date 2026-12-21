@@ -1,0 +1,6 @@
+[package]
+name = "wtp-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Core water-treatment process stages, checklist, and listing metadata for Durgapur Water Treatment Plant"
