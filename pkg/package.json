@@ -1,0 +1,17 @@
+{
+  "name": "wtp-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for Durgapur Water Treatment Plant landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "wtp_wasm_bg.wasm",
+    "wtp_wasm.js",
+    "wtp_wasm.d.ts"
+  ],
+  "main": "wtp_wasm.js",
+  "types": "wtp_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
