@@ -44,3 +44,36 @@
 | COCOMO II.2000 — Nominal | 0.861 | 2.49 | 379.1 | 4.91 | 0.51 | **$28,056** | **23,84,744** |
 | COCOMO II.2000 — Classical Calibrated | 0.861 | 1.18 | 179.0 | 3.87 | 0.30 | **$13,251** | **11,26,315** |
 | **COCOMO II.2000 — AI-Tools Calibrated** | **0.861** | **0.53** | **80.5** | **3.00** | **0.18** | **$5,959** | **5,06,520** |
+
+<!-- BEGIN_BRAIN_DATA_ADDENDUM -->
+
+---
+
+## Antigravity Brain Data & AI Session Telemetry (`COCOMO II.2000 AI-Tools Calibrated Addendum`)
+
+> Measured from `/home/userland/.gemini/antigravity-cli/brain` across **2** attributed AI session(s) and enriched via `gh` for `cyberia-org/durgapur-water-treatment-plant`.
+
+| Metric | Value |
+| :--- | ---: |
+| **GitHub Repository (`gh`)** | [`cyberia-org/durgapur-water-treatment-plant`](https://github.com/cyberia-org/durgapur-water-treatment-plant) (Public, `298 KB` on GitHub) |
+| **Primary Language (`gh`)** | `HTML` |
+| **Attributed AI Sessions** | **2** |
+| **Deduplicated Brain Data** | **0.66 MB** (`671.5 KB`) |
+| **Raw Brain On-Disk Footprint** | 0.85 MB (`866.0 KB`) |
+| **Estimated AI Tokens (`chars / 4`)** | **11,132** tokens |
+| **Recorded Tool Calls** | 0 |
+| **Brain Density (`KB / Code SLOC`)** | `0.81 KB/SLOC` (`13.4 tokens/SLOC`) |
+| **Brain-to-GitHub Repo Size Ratio** | `2.25x` |
+| **COCOMO II.2000 AI-Tools Calibrated Cost** | **$5,686** (`4,83,322 INR`, `0.51 PM`) |
+| **Brain-Weighted Pro LLM Allocation (0.77% share)** | **$3** (`231 INR`) |
+
+### Brain Data Category Breakdown (Deduplicated)
+
+| Brain Category | Size (KB) | Size (MB) | Share |
+| :--- | ---: | ---: | ---: |
+| Transcripts (`transcript_full.jsonl`) | 96.9 KB | 0.09 MB | 14.4% |
+| Steps, Tasks & Messages | 55.9 KB | 0.05 MB | 8.3% |
+| Scratch Scripts (`scratch/`) | 76.6 KB | 0.07 MB | 11.4% |
+| Artifacts & Media (`.md`, `.png`, `.jpg`) | 442.0 KB | 0.43 MB | 65.8% |
+
+<!-- END_BRAIN_DATA_ADDENDUM -->
